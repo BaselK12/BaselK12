@@ -1,13 +1,16 @@
 # Hi, I'm Basel 👋
 
-Student at Haifa University who builds real products for real businesses:
+QA Automation Engineer at **AvaTrade**. On the side, I build real products for real businesses:
 websites, dashboards, and AI-assisted tools.
 
-- 🛠️ Building websites and internal tools for small businesses (clinics, restaurants, trades)
+- 🧪 At AvaTrade: end-to-end and API test automation with Playwright and TypeScript, visual regression testing, and QA dashboards
+- 🛠️ On the side: websites and internal tools for small businesses (clinics, restaurants, trades)
 - 🤖 Interested in practical AI: sorting, summarizing, and automating everyday work
-- 🎓 Coursework in computer graphics, algorithms, and full-stack development
+- 🎓 Graduate of Haifa University
 
 ## Featured projects
+
+Selected projects from my degree:
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -18,4 +21,4 @@ websites, dashboards, and AI-assisted tools.
 
 ## Tools I use
 
-TypeScript · React · Next.js · Supabase · Python · Java · Tailwind CSS · Vercel
+TypeScript · Playwright · React · Next.js · Supabase · Python · Java · Tailwind CSS · Azure DevOps · Vercel
